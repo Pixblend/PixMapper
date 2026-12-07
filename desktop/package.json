@@ -1,0 +1,23 @@
+{
+  "name": "pixblend-mapper",
+  "version": "0.10.0",
+  "description": "PIXBLEND Mapper: generative projection-mapping console (desktop shell)",
+  "main": "main.js",
+  "scripts": {
+    "copy": "node -e \"require('fs').copyFileSync('../index.html','index.html')\"",
+    "start": "npm run copy && electron .",
+    "dist": "npm run copy && electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "art.pixblend.mapper",
+    "productName": "PIXBLEND Mapper",
+    "files": ["main.js", "index.html"],
+    "mac": { "target": "dmg" },
+    "win": { "target": "nsis" },
+    "linux": { "target": "AppImage" }
+  }
+}
