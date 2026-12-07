@@ -9,15 +9,25 @@
     "dist": "npm run copy && electron-builder"
   },
   "devDependencies": {
-    "electron": "^33.0.0",
-    "electron-builder": "^25.1.8"
+    "electron": "^32.0.0",
+    "electron-builder": "25.1.8"
   },
   "build": {
     "appId": "art.pixblend.mapper",
     "productName": "PIXBLEND Mapper",
-    "files": ["main.js", "index.html"],
-    "mac": { "target": "dmg" },
-    "win": { "target": "nsis" },
-    "linux": { "target": "AppImage" }
+    "files": [
+      "main.js",
+      "index.html"
+    ],
+    "mac": {
+      "target": "dmg",
+      "minimumSystemVersion": "10.15"
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "linux": {
+      "target": "AppImage"
+    }
   }
 }
