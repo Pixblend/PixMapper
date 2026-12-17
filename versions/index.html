@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIXBLEND Mapper · versions</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #2a2c2e; color: #e6e8e9;
+         font: 14px/1.5 "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { width: min(560px, calc(100% - 32px)); padding: 24px 0; }
+  h1 { font-size: 20px; font-weight: 600; margin: 0 0 4px; }
+  p.sub { margin: 0 0 20px; color: #9aa0a4; }
+  a.v { display: block; padding: 14px 16px; margin: 0 0 10px; border: 1px solid #141516; border-radius: 6px;
+        background: #35383b; color: inherit; text-decoration: none; }
+  a.v:hover, a.v:focus-visible { background: #3d4044; outline: 2px solid #ff7a5c; outline-offset: -2px; }
+  a.v b { font-size: 15px; font-weight: 600; }
+  a.v span { display: block; color: #9aa0a4; margin-top: 2px; }
+  .tag { display: inline-block; margin-left: 6px; padding: 0 6px; border-radius: 3px; background: #ff7a5c; color: #1d1f21; font-size: 11px; font-weight: 600; vertical-align: 2px; }
+  footer { margin-top: 18px; color: #7b8084; font-size: 12px; }
+  footer a { color: #9aa0a4; }
+</style>
+</head>
+<body>
+<main>
+  <h1>PIXBLEND Mapper</h1>
+  <p class="sub">Every released version, still running in the browser.</p>
+  <a class="v" href="../"><b>v0.13.3</b><span class="tag">current</span>
+    <span>Sketches (variables, setup, draw), templates, Code · Node, shader nodes, Explore GLSL.</span></a>
+  <a class="v" href="v0.10/"><b>v0.10</b>
+    <span>First public version: reaction–diffusion, NodeFlow, timeline, projector.</span></a>
+  <footer>Each version keeps its own saved project in your browser. Source and releases on <a href="https://github.com/Pixblend/PixMapper">GitHub</a>.</footer>
+</main>
+</body>
+</html>
