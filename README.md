@@ -11,8 +11,8 @@ Part of PIXBLEND, Tools · version 0.13.3 (prototype), December 2026.
 
 | Version | Open in the browser | Source |
 |---|---|---|
-| **v0.13.3** (current) · sketches, Code · Node, Explore GLSL | [https://pixblend.github.io/pixmapper/](https://pixblend.github.io/pixmapper/) | [`index.html`](https://github.com/Pixblend/pixmapper/blob/main/index.html) · tag [`v0.13.3`](https://github.com/Pixblend/pixmapper/tree/v0.13.3) |
-| **v0.10** (first public version) · reaction–diffusion only, NodeFlow | [https://pixblend.github.io/pixmapper/versions/v0.10/](https://pixblend.github.io/pixmapper/versions/v0.10/) | [`versions/v0.10/index.html`](https://github.com/Pixblend/pixmapper/blob/main/versions/v0.10/index.html) · [its README](https://github.com/Pixblend/pixmapper/blob/main/versions/v0.10/README.md) · tag [`v0.10`](https://github.com/Pixblend/pixmapper/tree/v0.10) |
+| **v0.13.3** (current) · sketches, Code · Node, Explore GLSL | [https://pixblend.github.io/PixMapper/](https://pixblend.github.io/PixMapper/) | [`index.html`](https://github.com/Pixblend/PixMapper/blob/main/index.html) · commit [`b4e344b`](https://github.com/Pixblend/PixMapper/tree/b4e344b) |
+| **v0.10** (first public version) · reaction–diffusion only, NodeFlow | [https://pixblend.github.io/PixMapper/versions/v0.10/](https://pixblend.github.io/PixMapper/versions/v0.10/) | [`versions/v0.10/index.html`](https://github.com/Pixblend/PixMapper/blob/main/versions/v0.10/index.html) · [its README](https://github.com/Pixblend/PixMapper/blob/main/versions/v0.10/README.md) · commit [`24e6590`](https://github.com/Pixblend/PixMapper/tree/24e6590) |
 
 The browser links work once GitHub Pages is on (*Settings › Pages › Deploy from branch › main*, root folder). Each version keeps its own saved project and window layout in the browser, so opening one does not change the other. v0.10 is kept as it was released; only its storage names were changed for that.
 
